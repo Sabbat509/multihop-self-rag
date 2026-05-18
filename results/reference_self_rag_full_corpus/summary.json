@@ -1,0 +1,70 @@
+{
+  "count": 2556,
+  "config": {
+    "dataset": "yixuantt/MultiHopRAG",
+    "split": "train",
+    "start": 0,
+    "limit": null,
+    "index_dir": "/root/rag-evaluation/datasets/multihop_rag/indexes/full_corpus/vector_index",
+    "top_k": 10,
+    "topic_partitioning": false,
+    "self_rag": true,
+    "self_rag_source": "akariasai/self-rag adapted short-form flow",
+    "mode": "always_retrieve",
+    "threshold": 0.2,
+    "use_groundness": true,
+    "use_utility": true,
+    "use_seqscore": true,
+    "model_name": "gemma2:2b",
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "metrics": {
+    "EM": 0.5774647887323944,
+    "Acc": 0.6130672926447575,
+    "F1": 0.5870610253170659,
+    "G-Sem": 0.7621348844586066,
+    "Token": 2.6486697965571206
+  },
+  "metrics_by_question_type": {
+    "comparison_query": {
+      "count": 856,
+      "EM": 0.5233644859813084,
+      "Acc": 0.5315420560747663,
+      "F1": 0.5317393061394606,
+      "G-Sem": 0.7777557381848744,
+      "Token": 3.7184579439252334
+    },
+    "inference_query": {
+      "count": 816,
+      "EM": 0.8823529411764706,
+      "Acc": 0.8982843137254902,
+      "F1": 0.9001225490196079,
+      "G-Sem": 0.9344991308764792,
+      "Token": 1.6053921568627452
+    },
+    "null_query": {
+      "count": 301,
+      "EM": 0.0,
+      "Acc": 0.18272425249169436,
+      "F1": 0.0017047399859080221,
+      "G-Sem": 0.13025304539271465,
+      "Token": 3.13953488372093
+    },
+    "temporal_query": {
+      "count": 583,
+      "EM": 0.5283018867924528,
+      "Acc": 0.5557461406518011,
+      "F1": 0.5323259140982569,
+      "G-Sem": 0.8241859268122329,
+      "Token": 2.2847341337907374
+    }
+  },
+  "self_rag": {
+    "retrieval": 2542,
+    "no_retrieval": 14,
+    "fully_supported": 2459,
+    "partially_supported": 96,
+    "no_support": 1,
+    "avg_utility": 1.7120500782472614
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Downloaded/generated data and indexes
+datasets/
+*.npy
+*.pkl
+
+# Local logs
+logs/
