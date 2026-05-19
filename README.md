@@ -4,7 +4,7 @@ This repository contains a standalone Self-RAG-style evaluation on the MultiHop-
 
 ## Experiment
 
-Dataset: `yixuantt/MultiHopRAG`
+Dataset: [`yixuantt/MultiHopRAG`](https://github.com/yixuantt/MultiHop-RAG/)
 
 RAG method: Self-RAG-style short-answer pipeline without topic partitioning
 
